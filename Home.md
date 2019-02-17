@@ -1,4 +1,4 @@
-This is a paping on rpi3. It can test tcp delay time.
+This is a paping on raspberry pi 3. It can test tcp delay time.
 ### How to use
 ```bash
 ./paping -h
